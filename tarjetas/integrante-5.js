@@ -1,7 +1,7 @@
 // archivo del integrante 5, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 5",
-  rol: "Rol / Tarea asignada",
+  nombre: "Martín Montaño",
+  rol: "Desarrollador / Desarrollo de backend (validaciones, api y seguridad",
   descripcion: "Editá solo este archivo en tu rama feat/integrante-5 y subilo con un PR.",
   avatar: "🛠️"
 });
