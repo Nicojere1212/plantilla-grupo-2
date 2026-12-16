@@ -1,8 +1,8 @@
 // archivo del pm, edita tus datos aca sin tocar el resto
 window.TARJETAS.push({
   nombre: "Maia",
-  rol: "PM · Coordinación y Merges",
-  descripcion: "Creé el repo del grupo, armé develop y reviso los Pull Requests del equipo.",
+  rol: "PM · Asignar tareas",
+  descripcion: "Definir objetivos del proyecto",
   avatar: "🧭",
   esPM: true
 });

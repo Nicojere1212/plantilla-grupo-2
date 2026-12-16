@@ -2,7 +2,7 @@
 window.TARJETAS.push({
   nombre: "Nicolas Reynoso",
   rol: "PM · Coordinación y Merges",
-  descripcion: "Creé el repo del grupo, armé develop y reviso los Pull Requests del equipo.",
+  descripcion: "Delegacion de tareas",
   avatar: "🕊️",
   esPM: true
 });
