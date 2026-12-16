@@ -15,17 +15,9 @@ Abrir el archivo `index.html` en cualquier navegador web (funciona con doble cli
 
 
 
-### Commits — Conventional Commits
+## Commits - Conventional Commits
 
-Usamos el estándar [Conventional Commits](https://www.conventionalcommits.org/es/) para todo el historial:
-
-```
-<tipo>(<scope>): <descripción breve en imperativo y minúsculas>
-
-[cuerpo opcional con más detalle]
-```
-
-### Tipos usados en este proyecto:
+## Tipos usados en este proyecto:
 
 | Tipo | Cuándo usarlo |
 |---|---|
