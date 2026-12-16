@@ -1,7 +1,7 @@
 // archivo del integrante 4, edita tus datos aca
 window.TARJETAS.push({
-  nombre: "Integrante 4",
-  rol: "Rol / Tarea asignada",
-  descripcion: "Editá solo este archivo en tu rama feat/integrante-4 y subilo con un PR.",
-  avatar: "⚡"
+  nombre: "Ignacio Torres",
+  rol: "integrante 4: limpiar el inodoro",
+  descripcion: "Me encanta limpiar el inodoro.",
+  avatar: "🐬"
 });
