@@ -19,7 +19,7 @@ Abrir el archivo `index.html` en cualquier navegador web (funciona con doble cli
 
 ## Tipos usados en este proyecto:
 
-| Tipo | Cuándo usarlo |
+| ERROR 2 | Cuándo usarlo |
 |---|---|
 | `feat` | Nueva funcionalidad |
 | `fix` | Corrección de un bug |
